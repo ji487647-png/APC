@@ -1,0 +1,6 @@
+{
+  "name": "Dhaga Bazar",
+  "description": "Dhaga Bazar - Your Online Shopping Partner. Shop Smart, Live Better across fashion, mobiles, electronics, home, and lifestyle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
